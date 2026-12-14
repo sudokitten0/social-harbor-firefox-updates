@@ -1,7 +1,18 @@
 {
   "addons": {
     "companion@socialharbor.local": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://raw.githubusercontent.com/sudokitten0/social-harbor-firefox-updates/main/Social-Harbor-Firefox-1.0.0.xpi",
+          "update_hash": "sha256:9b8926027b8c8ded7766cd8bebda24c61a7b2a9d8e2c0ac8fa473e3b109bd3fc",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
