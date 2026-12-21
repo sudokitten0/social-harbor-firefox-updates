@@ -7,4 +7,4 @@ Mozilla-signed releases of the Social Harbor Firefox companion and the update fe
 
 This repository holds only signed packages and the feed. The feed contains no server addresses, tokens or account data. The extension source and the release procedure live with the Social Harbor server. Each published file stays in place. A fix ships as a higher version.
 
-The latest release is [Social-Harbor-Firefox-1.0.0.xpi](https://raw.githubusercontent.com/sudokitten0/social-harbor-firefox-updates/main/Social-Harbor-Firefox-1.0.0.xpi).
+The latest release is [Social-Harbor-Firefox-1.1.0.xpi](https://raw.githubusercontent.com/sudokitten0/social-harbor-firefox-updates/main/Social-Harbor-Firefox-1.1.0.xpi).
